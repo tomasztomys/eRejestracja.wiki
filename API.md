@@ -14,4 +14,10 @@ You can use for example [XAMPP 7.0.4](https://www.apachefriends.org/download.htm
 
 ## Dev - Regular using
 ### 1. Download dependencies by Composer
-Type `composer install` in api's root directory (/api).
+Type `composer install` in command line in api's root directory (/api).
+
+### 2. Run WebServer
+Type `php -S 0.0.0.0:8000` in commmand line in api's root directory.
+
+### 3. Launch your browser
+Type `http://localhost:8000/` (or click [here](http://localhost:8000/)) in your browser.
