@@ -12,6 +12,6 @@ You can use for example [XAMPP 7.0.4](https://www.apachefriends.org/download.htm
 
 [Windows](https://getcomposer.org/doc/00-intro.md#installation-windows)
 
-## Using
+## Dev
 ### 1. Download dependencies by Composer
 Type `composer install` in api's root directory (/api).
