@@ -9,6 +9,7 @@ You can use for example [XAMPP 7.0.4](https://www.apachefriends.org/download.htm
 
 ### 2. Install Composer
 [Linux/Unix/OS X](https://getcomposer.org/doc/00-intro.md#installation-linux-unix-osx)
+
 [Windows](https://getcomposer.org/doc/00-intro.md#installation-windows)
 
 ## Using
