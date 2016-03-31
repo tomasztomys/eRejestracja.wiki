@@ -3,7 +3,7 @@
 
 `http://api.iwm.tomys.me`
 
-## Installation
+## Dev - Installation
 ### 1. Install PHP7
 You can use for example [XAMPP 7.0.4](https://www.apachefriends.org/download.html)
 
@@ -12,6 +12,6 @@ You can use for example [XAMPP 7.0.4](https://www.apachefriends.org/download.htm
 
 [Windows](https://getcomposer.org/doc/00-intro.md#installation-windows)
 
-## Dev
+## Dev - Regular using
 ### 1. Download dependencies by Composer
 Type `composer install` in api's root directory (/api).
