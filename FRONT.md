@@ -1,4 +1,6 @@
-## URL
-`http://iwm.tomys.me`
+## Dev - Regular using
+### 1. Install node modules
+`npm install`
 
-[url](http://iwm.tomys.me)
+### 2. Run Website
+Type `npm start` in commmand line in front's root directory.
