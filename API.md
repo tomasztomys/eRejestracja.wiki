@@ -17,10 +17,10 @@ You can use for example [XAMPP 7.0.4](https://www.apachefriends.org/download.htm
 Type `composer install` in command line in api's root directory (/api).
 
 ### 2. Run WebServer
-Type `php -S 0.0.0.0:8000` in commmand line in api's root directory.
+Type `php -S 0.0.0.0:3001` in commmand line in api's root directory.
 
 ### 3. Launch your browser
-Type `http://localhost:8000/` in your browser (or click [here](http://localhost:8000/)).
+Type `http://localhost:3001/` in your browser (or click [here](http://localhost:3001/)).
 
 ## Calls documentation
 [Calls documentation](API-Calls)
