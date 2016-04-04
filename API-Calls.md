@@ -12,5 +12,5 @@ Mock data:
 
 Response:  
     {
-  login: Bool
+      login: Bool
     }
