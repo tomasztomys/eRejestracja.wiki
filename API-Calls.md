@@ -12,7 +12,7 @@ Mock data:
 
 Response:  
     `
-    {  
+   {  
      login: Bool  
-    }
+   }
 `
