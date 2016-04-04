@@ -2,19 +2,15 @@
 
 ## /authorizations
 ### /authorizations
-Params:
-
-`email`: String
-
+Params:  
+`email`: String  
 `password`: String
 
-Mock data:
-
-`email`: tomasz@tomys.pl
-
+Mock data:  
+`email`: tomasz@tomys.pl  
 `password`: tomasz
 
-Response:
-`{
-  login: Bool
+Response:  
+`{  
+  login: Bool  
 }`
