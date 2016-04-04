@@ -21,3 +21,6 @@ Type `php -S 0.0.0.0:8000` in commmand line in api's root directory.
 
 ### 3. Launch your browser
 Type `http://localhost:8000/` in your browser (or click [here](http://localhost:8000/)).
+
+## Calls documentation
+[Calls documentation](API-Calls)
