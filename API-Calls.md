@@ -11,7 +11,7 @@ Mock data:
 `password`: tomasz
 
 Response:  
-```
+```php
 {  
   login: Bool  
 }
