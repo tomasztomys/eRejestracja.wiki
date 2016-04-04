@@ -1,6 +1,6 @@
 ## API Calls
 
-[/authorizations](API-Calls/authorizations)
+[/authorizations](API-Calls#/authorizations)
 
 ## /authorizations
 ### /authorizations
