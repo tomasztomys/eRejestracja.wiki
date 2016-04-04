@@ -1,5 +1,7 @@
 ## API Calls
 
+`/authorizations`
+
 ## /authorizations
 ### /authorizations
 Params:  
