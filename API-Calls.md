@@ -3,12 +3,20 @@
 ## /authorizations
 ### /authorizations
 Params:  
-`email`: String  
-`password`: String
+```php
+{
+  'email': String  
+  'password': Bool
+}
+```
 
 Mock data:  
-`email`: tomasz@tomys.pl  
-`password`: tomasz
+```php
+{
+  'email': 'tomasz@tomys.pl'  
+  'password': 'tomasz'
+}
+```
 
 Response:  
 ```php
