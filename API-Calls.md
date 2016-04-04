@@ -11,6 +11,6 @@ Mock data:
 `password`: tomasz
 
 Response:  
-`{  
-  login: Bool  
-}`
+`{`  
+`  login: Bool`  
+`}`
