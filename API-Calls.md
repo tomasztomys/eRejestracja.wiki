@@ -14,4 +14,4 @@ Response:
 ```
 {  
   login: Bool  
-}```
+}
