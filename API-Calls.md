@@ -1,7 +1,7 @@
 ## API Calls
 
 ## /authorizations
-# /authorizations
+### /authorizations
 Params:
 `email`: String
 `password`: String
