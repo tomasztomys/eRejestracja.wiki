@@ -59,15 +59,17 @@ Params:
 
 Response:  
 ```php
-{ doctors: [
-  {  
-    id: Int,
-    name: String,
-    surname: String,
-    email: String,
-    pesel: String,
-    type: 'doctor'
-    specialization: String
-  }
-]}
+{ 
+  doctors: [
+    {  
+      id: Int,
+      name: String,
+      surname: String,
+      email: String,
+      pesel: String,
+      type: 'doctor'
+      specialization: String
+    }
+  ]
+}
 ```
