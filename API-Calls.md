@@ -3,7 +3,7 @@
 [/authorizations](API-Calls#authorizations)
 
 ## /authorizations
-### /authorizations
+### POST /authorizations
 Params:  
 ```php
 {
@@ -25,4 +25,49 @@ Response:
 {  
   login: Bool  
 }
+```
+
+## /user
+### GET /user
+Params:  
+```php
+{
+}
+```
+
+Response:  
+```php
+{  
+  id: Int,
+  name: String,
+  surname: String,
+  email: String,
+  pesel: String,
+  type: String ['patient', 'doctor', 'admin']
+  ?specialization: String
+}
+```
+
+## /doctors
+### GET /doctors
+Params:  
+```php
+{
+  ?specialization: String
+}
+```
+
+Response:  
+```php
+{ doctors: [
+  {  
+    id: Int,
+    name: String,
+    surname: String,
+    email: String,
+    pesel: String,
+    type: 'doctor'
+    specialization: String
+  }
+]}
 ```
