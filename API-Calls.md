@@ -7,16 +7,16 @@
 Params:  
 ```php
 {
-  'email': String  
-  'password': Bool
+  email: String  
+  password: Bool
 }
 ```
 
 Mock data:  
 ```php
 {
-  'email': 'tomasz@tomys.pl'  
-  'password': 'tomasz'
+  email: 'tomasz@tomys.pl'  
+  password: 'tomasz'
 }
 ```
 
