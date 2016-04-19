@@ -1,5 +1,6 @@
 ## API Calls
 
+
 [/authorizations](API-Calls#authorizations)
 
 ## /authorizations
@@ -90,6 +91,3 @@ Responses:
   error: "Doctor not found"
 }
 ```
-
-## /reset
-### POST /reset
