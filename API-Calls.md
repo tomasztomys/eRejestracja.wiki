@@ -59,8 +59,7 @@ Params:
 
 Response:  
 ```php
-{ 
-  doctors: [
+[ 
     {  
       id: Int,
       name: String,
@@ -70,6 +69,24 @@ Response:
       type: 'doctor'
       specialization: String
     }
-  ]
+]
+```
+
+### DELETE /doctors/{id}
+arg:  
+```php
+{
+  id: Int
+}
+```
+
+Response:  
+```php
+[]
+```
+
+```php
+{
+  error: "Doctor not found"
 }
 ```
