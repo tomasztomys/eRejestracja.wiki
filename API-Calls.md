@@ -1,8 +1,12 @@
 ## API Calls
 
 
-[/authorizations](API-Calls#authorizations)
+[/reset](API-Calls#reset)  
+[/doctors](API-Calls#doctors)  
+[/authorizations](API-Calls#authorizations)  
 
+## /reset
+### POST /reset
 ## /authorizations
 ### POST /authorizations
 Params:  
