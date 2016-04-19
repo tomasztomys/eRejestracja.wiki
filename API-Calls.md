@@ -80,7 +80,7 @@ arg:
 }
 ```
 
-Response:  
+Responses:  
 ```php
 []
 ```
@@ -90,3 +90,6 @@ Response:
   error: "Doctor not found"
 }
 ```
+
+## /reset
+### POST /reset
