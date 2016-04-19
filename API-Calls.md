@@ -2,11 +2,14 @@
 
 
 [/reset](API-Calls#reset)  
-[/doctors](API-Calls#doctors)  
 [/authorizations](API-Calls#authorizations)  
+[/doctors](API-Calls#doctors)  
 
 ## /reset
 ### POST /reset
+
+Reset DB to default state.
+
 ## /authorizations
 ### POST /authorizations
 Params:  
