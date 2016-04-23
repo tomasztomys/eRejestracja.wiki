@@ -98,3 +98,44 @@ Responses:
   error: "Doctor not found"
 }
 ```
+
+## /patients
+### GET /patients
+Params:  
+```php
+{
+}
+```
+
+Response:  
+```php
+[ 
+    {  
+      id: Int,
+      name: String,
+      surname: String,
+      email: String,
+      pesel: String,
+      type: 'doctor'
+    }
+]
+```
+
+### DELETE /patients/{id}
+arg:  
+```php
+{
+  id: Int
+}
+```
+
+Responses:  
+```php
+[]
+```
+
+```php
+{
+  error: "Patient not found"
+}
+```
