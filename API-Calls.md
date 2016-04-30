@@ -116,7 +116,7 @@ Response:
       surname: String,
       email: String,
       pesel: String,
-      type: 'doctor'
+      type: 'patient'
     }
 ]
 ```
