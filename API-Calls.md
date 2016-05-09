@@ -104,6 +104,26 @@ Responses:
 }
 ```
 
+### PUT /doctors/{id}
+arg:  
+```php
+{
+  id: Int
+  Doctor-Entity
+}
+```
+
+Responses:  
+```php
+[]
+```
+
+```php
+{
+  error: "Doctor not found"
+}
+```
+
 ## /patients
 
 The same as /doctors, but Patient-Entity is:
