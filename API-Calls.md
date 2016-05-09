@@ -140,6 +140,19 @@ Responses:
 }
 ```
 
+### POST /doctors
+arg:  
+```php
+{
+  Doctor-Entity (without id)
+}
+```
+
+Responses:  
+```php
+[]
+```
+
 ## /patients
 
 The same as /doctors, but Patient-Entity is:
