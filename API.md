@@ -4,7 +4,7 @@
 `http://api.iwm.tomys.me`
 
 ## Dev - Installation
-### 1. Install PHP7
+### 1. Install PHP >=5.6
 You can use for example [XAMPP 7.0.4](https://www.apachefriends.org/download.html)
 
 ### 2. Install Composer
