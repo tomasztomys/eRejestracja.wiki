@@ -100,7 +100,7 @@ Doctor-Entity
 ```
 
 ### DELETE /doctors/{id}
-arg:  
+Params:  
 ```php
 {
   id: Int
@@ -120,12 +120,16 @@ Responses:
 ```
 
 ### PUT /doctors/{id}
-arg:  
+Params:  
 ```php
 {
   id: Int
-  Doctor-Entity
 }
+```
+
+Body:
+```php
+  Doctor-Entity
 ```
 
 Responses:  
@@ -141,7 +145,7 @@ Responses:
 ```
 
 ### POST /doctors
-arg:  
+Body:  
 ```php
 {
   Doctor-Entity (without id)
