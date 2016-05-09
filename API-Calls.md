@@ -73,7 +73,6 @@ Response:
       name: String,
       surname: String,
       email: String,
-      pesel: String,
       type: 'doctor'
       specialization: String
     }
