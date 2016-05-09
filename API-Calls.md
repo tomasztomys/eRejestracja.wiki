@@ -80,9 +80,16 @@ Params:
 }
 ```
 
-Response:  
+Responses:  
 ```php
 Doctor-Entity
+```
+
+```php
+422
+{
+  error: "Doctor not found"
+}
 ```
 
 ### DELETE /doctors/{id}
@@ -99,6 +106,7 @@ Responses:
 ```
 
 ```php
+422
 {
   error: "Doctor not found"
 }
@@ -119,6 +127,7 @@ Responses:
 ```
 
 ```php
+422
 {
   error: "Doctor not found"
 }
