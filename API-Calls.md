@@ -20,18 +20,11 @@ Params:
 }
 ```
 
-Mock data:  
-```php
-{
-  email: 'tomasz@tomys.pl'  
-  password: 'tomasz'
-}
-```
-
 Response:  
 ```php
 {  
-  login: Bool  
+  login: Bool
+  user: Doctor/Patient/Admin-Entity (see e.g. GET /doctors/{id} ) 
 }
 ```
 
@@ -77,6 +70,19 @@ Response:
       specialization: String
     }
 ]
+```
+
+### GET /doctors/{id}
+Params:  
+```php
+{
+  id: Int
+}
+```
+
+Response:  
+```php
+Doctor-Entity
 ```
 
 ### DELETE /doctors/{id}
