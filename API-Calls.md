@@ -105,16 +105,9 @@ Responses:
 ```
 
 ## /patients
-### GET /patients
-Params:  
-```php
-{
-}
-```
 
-Response:  
+The same as /doctors, but Patient-Entity is:
 ```php
-[ 
     {  
       id: Int,
       name: String,
@@ -123,24 +116,4 @@ Response:
       pesel: String,
       type: 'patient'
     }
-]
-```
-
-### DELETE /patients/{id}
-arg:  
-```php
-{
-  id: Int
-}
-```
-
-Responses:  
-```php
-[]
-```
-
-```php
-{
-  error: "Patient not found"
-}
 ```
