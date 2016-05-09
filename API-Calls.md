@@ -16,7 +16,7 @@ Params:
 ```php
 {
   email: String  
-  password: Bool
+  password: String
 }
 ```
 
