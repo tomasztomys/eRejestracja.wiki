@@ -20,11 +20,18 @@ Params:
 }
 ```
 
-Response:  
+Responses:  
 ```php
 {  
-  login: Bool
+  login: true
   user: Doctor/Patient/Admin-Entity (see e.g. GET /doctors/{id} ) 
+}
+```
+  
+```php
+422
+{  
+  login: false
 }
 ```
 
